@@ -17,6 +17,13 @@ vim.keymap.set("n", "<C-p>", ":bp<CR>")
 -- ?
 vim.keymap.set('t', '<Esc>', '<C-\\><C-n>')
 
+vim.api.nvim_create_user_command("Pyrun", function()
+  vim.cmd("w")
+  vim.cmd("vert term uv run %")
+end, {})
+
+vim.keymap.set("n", "<leader>p", ":Pyrun<CR>", {desc="Run current file in split terminal"})
+
 -- Navigating Windows
 vim.keymap.set({ 't', 'i' }, '<A-h>', '<C-\\><C-n><C-w>h')
 vim.keymap.set({ 't', 'i' }, '<A-j>', '<C-\\><C-n><C-w>j')
