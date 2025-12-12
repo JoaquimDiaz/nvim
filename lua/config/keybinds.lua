@@ -4,11 +4,12 @@ vim.g.mapleader = ' '
 vim.keymap.set("n", "<leader>cd", ":Ex<CR>")
 
 -- Reload config
-vim.keymap.set("n", "<leader>rl", ":source $MYVIMRC<CR>")
+vim.keymap.set("n", "<leader>rl", ":source ~/nixos-config/config/nvim/init.lua<CR>")
 
 -- Saving/Quitting
 vim.keymap.set("n", "<leader>w", ":w<CR>")
 vim.keymap.set("n", "<leader>q", ":q<CR>")
+vim.keymap.set("n", "<leader>d", ":bd<CR>", { desc = "Close the current buffer" })
 
 -- Cycling buffers
 vim.keymap.set("n", "<C-n>", ":bn<CR>")
